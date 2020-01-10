@@ -16,7 +16,7 @@ Der Index selbst soll offen sein und zwar in Bezug auf sämtliche Aspekte und di
 
 Metafacture: https://github.com/metafacture/metafacture-core
 
-Momentan ist die Nutzung von Metafacture nicht besonders komfortabel, eine Morph-Datei zur Konfiguration wird derzeit in XML geschrieben. Mit [Metafacture-Fix](https://github.com/metafacture/metafacture-fix) wurden Anstrengungen begonnen, eine einfache nicht-stream-basierte Sprache für die Konfiguration zu verwenden. Zudem soll auf Basis von Metafacture-Fix eine Weboberfläche ("Playground") zum Ausprobieren von Metafacture-Prozessen entwickelt werden. Beide Projekte (oer-index und metafacture-fix) sollen sich in ihrer Umsetzun gegenseitig befruchten. 
+Momentan ist die Nutzung von Metafacture nicht besonders komfortabel, eine Morph-Datei zur Konfiguration muss zu Zeit noch in XML geschrieben werden. Mit [Metafacture-Fix](https://github.com/metafacture/metafacture-fix) wurden Anstrengungen begonnen, eine einfache nicht-stream-basierte Sprache für die Konfiguration zu verwenden. Zudem soll auf Basis von Metafacture-Fix eine Weboberfläche ("Playground") zum Ausprobieren von Metafacture-Prozessen entwickelt werden. Beide Projekte (oer-index und metafacture-fix) sollen sich in ihrer Umsetzun gegenseitig befruchten. 
 
 Ziel: ein Tool plus Weboberfläche, mit dem Quellen, Harvestingmethode und Transformation konfiguriert und dokumentiert werden können um leicht von Dritten für weitere Quellen nachgenutzt und angepasst werden zu können.
 
