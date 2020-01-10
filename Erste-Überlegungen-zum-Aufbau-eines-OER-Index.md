@@ -24,6 +24,8 @@ Ziel: ein Tool plus Weboberfläche, mit dem Quellen, Harvestingmethode und Trans
 
 Der Index wird auf Elasticsearch basieren, was die leichte Bereitstellung einer mächtigen offenen API ermöglicht, vgl. die [lobid](https://lobid.org)-Dienste. Jede einzelne Quelle soll nach Bedarf für eine Recherche zu- oder abgeschaltet werden können.
 
+Anmerkung: Da Metafacture modular aufgebaut ist und die Indexierung in verschiedene Umgebungen unterstützt, kann ohne Probleme derselbe Prozess nachgenutzt werden, um den OER-Index mit Solr laufen zu lassen (siehe zum Beispiel die beiden Indexing Plugins für [Elasticsearch](https://github.com/metafacture/metafacture-core/tree/master/metafacture-elasticsearch) und [Solr](https://github.com/metafacture/metafacture-solr-plugin).
+
 ## Rechercheoberfläche
 
 Auf Basis der offenen API kann der Index in verschiedene Dienste eingebunden werden. Eine Rechercheoberfläche sollte direkt angeboten werden, um den Funktionsumfang des Index zu zeigen.
