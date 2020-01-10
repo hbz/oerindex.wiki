@@ -10,7 +10,7 @@ Der Index selbst soll offen sein und zwar in Bezug auf sämtliche Aspekte und di
    - die Überführung in ein einheitliches Indexformat (Datentransformationstool plus Konfiguration)
 - offene API zur Abfrage des Index
 
-# Erste Gedanken zur Umsetzung
+# Umsetzung
 
 ## Harvesting, Transformation und Indexierung der Daten mit Metafacture
 
